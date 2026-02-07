@@ -25,7 +25,7 @@ api-tareas/
 
 Clonar el repositorio:
 ```bash
-git clone https://github.com/TU_USUARIO/api-tareas.git
+git 
 cd api-tareas
 ```
 
@@ -109,13 +109,15 @@ La API maneja errores de forma controlada y responde en formato JSON:
 - 404: Ruta no encontrada
 - 500: Error interno del servidor
 
+
 ## Pruebas
 
 Las pruebas de la API se realizaron utilizando Thunder Client (extensión de Visual Studio Code) para enviar peticiones HTTP y verificar el funcionamiento del CRUD y la autenticación.
+
 
 ## Conclusión
 
 Este proyecto permitió reforzar conocimientos sobre el desarrollo de APIs REST, el uso de Express.js, la asincronía en Node.js, el manejo de archivos con fs.promises, la autenticación con JWT, el uso de middleware y el manejo adecuado de errores. La API cumple con los requisitos establecidos y demuestra el funcionamiento de un backend seguro y funcional.
 
-Autor: Axel Aguilar Martínez  
-Actividad: Desarrollo de API RESTful con Node.js
+Autor: Caleb de León Heredia  
+Actividad: Actividad 3
